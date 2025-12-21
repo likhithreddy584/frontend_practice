@@ -1,0 +1,83 @@
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f7fa;
+  padding: 20px;
+}
+
+
+.scorecard {
+  max-width: 900px;
+  margin: auto;
+    background: #ffffff;
+  border: 1px solid #ddd;
+}
+
+.header {
+  background: #e8f4ff;
+  padding: 12px 16px;
+  border-bottom: 1px solid #ddd;
+}
+
+.header h2 {
+  margin: 0;
+  font-size: 18px;
+}
+
+.header span {
+  font-size: 14px;
+  font-weight: normal;
+  color: #555;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+thead {
+  background: #f2f2f2;
+}
+
+th, td {
+  padding: 10px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: center;
+  font-size: 14px;
+}
+
+th.batting,
+td.batting {
+  text-align: left;
+  width: 45%;
+}
+
+td.batting span {
+  display: block;
+  font-size: 12px;
+  color: #666;
+}
+
+tbody tr:hover {
+  background: #fafafa;
+}
+
+.not-out {
+  border-left: 4px solid #1e88e5;
+  padding-left: 6px;
+}
+
+.extras td {
+  background: #fafafa;
+  font-weight: bold;
+}
+
+tfoot td {
+  background: #f2f2f2;
+  font-weight: bold;
+}
+
+.total span {
+  font-weight: normal;
+  font-size: 13px;
+  color: #555;
+}
