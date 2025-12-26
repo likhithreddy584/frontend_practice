@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Classic Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="game-container">
+        <div class="header">
+            <h1>SNAKE</h1>
+            <div class="score-box">Score: <span id="score">0</span></div>
+        </div>
+        
+        <div class="canvas-wrapper">
+            <canvas id="gameCanvas" width="400" height="400"></canvas>
+            
+            <div id="start-screen" class="overlay">
+                <h2>Press any arrow key to start</h2>
+            </div>
+            <div id="game-over-screen" class="overlay hidden">
+                <h2>Game Over!</h2>
+                <button onclick="resetGame()">Play Again</button>
+            </div>
+        </div>
+         <p class="controls">Use Arrow Keys or WASD to move</p>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
