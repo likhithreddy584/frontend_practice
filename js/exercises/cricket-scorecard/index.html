@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Live Cricket Scores</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🏏 Live Cricket Scores</h1>
+            <button id="refreshBtn" class="refresh-btn">↻ Refresh</button>
+        </header>
+
+        <div id="loading" class="loading">Loading matches...</div>
+        <div id="error" class="error" style="display: none;"></div>
+        
+        <div id="matches" class="matches-container"></div>
+        
+        <div id="scorecard" class="scorecard-modal" style="display: none;">
+            <div class="scorecard-content">
+                <button class="close-btn" id="closeScorecard">×</button>
+                <div id="scorecardData"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
